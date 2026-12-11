@@ -1,0 +1,22 @@
+name = "mo84305"
+defaultTargets = ["MO84305"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+# Same Mathlib as Left to Solve's pinned formal-conjectures commit
+# 9097e2f90e66d2f6244209cb1c07f7120d17ec53 (lean4 v4.33.1, mathlib v4.33.1).
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "MO84305"
+globs = ["MO84305.+"]
+
+[[lean_lib]]
+name = "OMAStatements"
+globs = ["OMAStatements.+"]
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }

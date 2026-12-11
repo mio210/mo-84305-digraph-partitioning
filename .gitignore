@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Lean 4 / Lake build cache (multi-GB)
+lean_project/.lake/
+*.olean
+*.ilean
+*.c
+*.trace
+
+# Local review logs & OS files
+*_review.md
+.DS_Store
+Thumbs.db
